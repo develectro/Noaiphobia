@@ -22,6 +22,15 @@ This repository serves as the primary technical and conceptual registry for **"N
 
 ---
 
+
+## 📜 Background & Attribution
+
+While the hyphenated expression "No-AI-phobia" and its initial analogy to Nomophobia appeared in a brief introductory note on Medium in January 2024, this repository documents the first lexical adoption of the closed-compound form "Noaiphobia" (#NoAIPhobia) and establishes the first structured, multi-pillar conceptual framework analyzing its cognitive, behavioral, and neuro-reward mechanisms (published on LinkedIn and GitHub on March 14, 2026).
+This archive serves as a timestamped technical and conceptual reference for researchers exploring human–AI dependency and cognitive offloading.
+
+
+---
+
 ##  📌 Intellectual Property & Timestamping
 The existence of this repository and the initial `commit` history serve as legally verifiable proof of conceptual origin. This project is intended to function as the "Birth Certificate" of the term in the global technical and psychological discourse.
 
