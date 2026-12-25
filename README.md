@@ -3,7 +3,7 @@
 # Noaiphobia (No-AI Phobia) Research Repository
 
 ## 📜 Official Declaration of Conceptual Priority
-**Term:** Noaiphobia (or *No-AI Phobia*)  
+**Term:** Noaiphobia (Meaning *No-AI Phobia*)  
 **Date of Conceptualization:** March 14, 2026  
 **Originator:**Mustafa Adam (develectro)
 
