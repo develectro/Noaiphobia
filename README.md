@@ -25,7 +25,7 @@ This repository serves as the primary technical and conceptual registry for **"N
 ##  📌 Intellectual Property & Timestamping
 The existence of this repository and the initial `commit` history serve as legally verifiable proof of conceptual origin. This project is intended to function as the "Birth Certificate" of the term in the global technical and psychological discourse.
 
-* **Primary Source (LinkedIn Article):** [Insert Link Here]
+* **Primary Source (LinkedIn Article):** [https://lnkd.in/p/e4z_N37k]
 * **Status:** Digitally Registered Conceptual Innovation.
 
 ## 🤝 Call for Collaboration
