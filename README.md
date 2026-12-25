@@ -5,7 +5,7 @@
 ## 📜 Official Declaration of Conceptual Priority
 **Term:** Noaiphobia (or *No-AI Phobia*)  
 **Date of Conceptualization:** March 14, 2026  
-**Originator:** develectro
+**Originator:**Mustafa Adam (develectro)
 
 This repository serves as the primary technical and conceptual registry for **"Noaiphobia"**. By establishing this documentation, I hereby assert conceptual priority over the term "Noaiphobia," defined herein as a novel anxiety disorder arising from the pervasive integration of Artificial Intelligence into human cognitive workflows. This record serves as an immutable digital timestamp for the origin of this concept.
 
