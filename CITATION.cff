@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use or reference the term Noaiphobia, please cite it using these metadata."
+title: "Noaiphobia (No-AI Phobia): Conceptualizing Anxiety and Cognitive Dependency in Human-AI Symbiosis"
+authors:
+  - family-names: "Adam"
+    given-names: "Mustafa"
+    alias: "develectro"
+date-released: 2026-03-14
+url: "https://github.com/develectro/Noaiphobia"
+keywords:
+  - "Noaiphobia"
+  - "No-AI Phobia"
+  - "Digital Anxiety"
+  - "AI Dependency"
+  - "Tech Psychology"
+  - "Human-Computer Interaction"
